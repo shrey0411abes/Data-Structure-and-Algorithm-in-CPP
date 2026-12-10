@@ -1,0 +1,1 @@
+//given an array of the integers and another number K . Determine whether or not there exist two elemets in the array whose sum is exactly K.
